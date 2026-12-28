@@ -8,3 +8,11 @@
   from the root of `main` (https://gomugomuman.github.io/travel-plan/).
   Do not update the old "Japan Field Index" claude.ai artifact or the Notion pages.
 - Commit changes to `index.html` and push them to `main` so the live page updates.
+
+# Vietnam + Taiwan trip (Dec 26, 2026 – Jan 14, 2027)
+
+- **Public page:** `vietnam-taiwan/index.html`, served at https://gomugomuman.github.io/travel-plan/vietnam-taiwan/.
+  It is a scrubbed copy of the claude.ai "Vietnam + Taiwan Field Index" artifact (which keeps the full
+  version with hotels, flights, bookings and to-dos) and of the Notion trip page.
+- Keep hotel names, flight numbers and times, booking references, the to-do list, the personal shopping
+  and gift list, health appointments and people's full names off this page.
